@@ -264,7 +264,5 @@ The dashboard supports the following investigation process:
 
 **Joel Perez**
 
-Data Analytics · Business Intelligence · Power BI · Power Platform
-**Joel Perez**
+Data Analytics · Business Intelligence · Power BI · Power Platform · Python
 
-Data Analytics · Business Intelligence · Power BI · Power Platform
